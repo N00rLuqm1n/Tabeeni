@@ -90,7 +90,7 @@ url = "2.5"
 # Windows only: lowers the webview's memory target while the window is minimized. Both are
 # already built for Tauri's WebView2 backend (same versions).
 webview2-com = "0.39.1"
-windows-core = "0.62.2"
+windows-core = "0.101.0"
 zeroize = "1.8"
 
 [workspace.lints.rust]
