@@ -12,6 +12,8 @@ export interface AddonEntry {
   version?: string | undefined;
   author?: string | undefined;
   stremioCount?: number | undefined;
+  configurable?: boolean | undefined;
+  configureUrl?: string | undefined;
 }
 
 export interface AddonCategory {
@@ -27,7 +29,7 @@ export interface DirectoryData {
   fetchedAt: number;
 }
 
-const CACHE_KEY = 'tabeeni.addonDirectory.v2';
+const CACHE_KEY = 'tabeeni.addonDirectory.v3';
 const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 const ADDONS_API = 'https://stremio-addons.net/api/v0/addons';
 const CATEGORIES_API = 'https://stremio-addons.net/api/v0/categories';
@@ -73,21 +75,30 @@ export const FALLBACK_ADDONS: AddonEntry[] = [
     name: 'Torrentio',
     description: 'Provides torrent streams from scraped torrent providers (YTS, EZTV, 1337x, RARBG, etc).',
     manifestUrl: 'https://torrentio.strem.fun/manifest.json',
+    icon: 'https://torrentio.strem.fun/images/logo_v1.png',
     categories: ['Streams', 'Torrents'],
+    configurable: true,
+    configureUrl: 'https://torrentio.strem.fun/configure',
   },
   {
     id: 'mediafusion',
     name: 'MediaFusion',
     description: 'Universal Stremio add-on for movies, series, live sports & debrid caching.',
     manifestUrl: 'https://mediafusion.elfhosted.com/manifest.json',
+    icon: 'https://raw.githubusercontent.com/mhdzumair/MediaFusion/main/resources/images/mediafusion_logo.png',
     categories: ['Streams', 'Debrid'],
+    configurable: true,
+    configureUrl: 'https://mediafusion.elfhosted.com/configure',
   },
   {
     id: 'comet',
     name: 'Comet',
     description: 'Fast Stremio torrent/debrid search add-on with Jackett & Zilean support.',
     manifestUrl: 'https://comet.elfhosted.com/manifest.json',
+    icon: 'https://raw.githubusercontent.com/g0ldyy/comet/main/comet/assets/icon.png',
     categories: ['Streams', 'Debrid'],
+    configurable: true,
+    configureUrl: 'https://comet.elfhosted.com/configure',
   },
   {
     id: 'jackettio',
@@ -95,6 +106,8 @@ export const FALLBACK_ADDONS: AddonEntry[] = [
     description: 'Stremio addon resolving streams via Jackett and Debrid services.',
     manifestUrl: 'https://jackettio.elfhosted.com/manifest.json',
     categories: ['Streams', 'Debrid'],
+    configurable: true,
+    configureUrl: 'https://jackettio.elfhosted.com/configure',
   },
   {
     id: 'knightcrawler',
@@ -102,6 +115,8 @@ export const FALLBACK_ADDONS: AddonEntry[] = [
     description: 'Community-powered torrent & debrid stream indexer for Stremio.',
     manifestUrl: 'https://knightcrawler.elfhosted.com/manifest.json',
     categories: ['Streams', 'Torrents'],
+    configurable: true,
+    configureUrl: 'https://knightcrawler.elfhosted.com/configure',
   },
   {
     id: 'annatar',
@@ -109,6 +124,8 @@ export const FALLBACK_ADDONS: AddonEntry[] = [
     description: 'Fast cached debrid stream finder for movies and series.',
     manifestUrl: 'https://annatar.elfhosted.com/manifest.json',
     categories: ['Streams', 'Debrid'],
+    configurable: true,
+    configureUrl: 'https://annatar.elfhosted.com/configure',
   },
   {
     id: 'cyberflix',
@@ -221,26 +238,50 @@ interface RawAddon {
     description?: string;
     logo?: string;
     version?: string;
+    behaviorHints?: {
+      configurable?: boolean;
+      configurationRequired?: boolean;
+    };
   };
+  behaviorHints?: {
+    configurable?: boolean;
+    configurationRequired?: boolean;
+  };
+  configureUrl?: string;
+}
+
+function deriveConfigureUrl(manifestUrl: string, explicit?: string): string {
+  if (explicit && /^https?:\/\//i.test(explicit)) return explicit;
+  return manifestUrl.replace(/\/manifest\.json$/i, '/configure');
 }
 
 function mapRawAddon(raw: RawAddon): AddonEntry | null {
   const url = raw.manifestUrl ?? raw.transportUrl;
   const name = raw.name ?? raw.manifest?.name;
   if (!url || !name) return null;
+  const normalizedUrl = normalizeAddonUrl(url);
+  const hints = raw.behaviorHints ?? raw.manifest?.behaviorHints;
+  const knownConfigurable = /torrentio|comet|mediafusion|jackettio|knightcrawler|annatar|subdl|orion|debrid/i.test(
+    `${name} ${normalizedUrl}`,
+  );
+  const configurable = Boolean(
+    hints?.configurable || hints?.configurationRequired || raw.configureUrl || knownConfigurable,
+  );
   const cats = (raw.categories ?? [])
     .map((c) => (typeof c === 'string' ? c : c.name ?? ''))
     .filter(Boolean);
   return {
-    id: raw.id ?? raw._id ?? raw.manifest?.id ?? url,
+    id: raw.id ?? raw._id ?? raw.manifest?.id ?? normalizedUrl,
     name,
     description: raw.description ?? raw.manifest?.description ?? '',
-    manifestUrl: normalizeAddonUrl(url),
+    manifestUrl: normalizedUrl,
     icon: raw.icon ?? raw.logo ?? raw.manifest?.logo,
     categories: cats,
     version: raw.version ?? raw.manifest?.version,
     author: raw.author,
     stremioCount: raw.installs,
+    configurable,
+    configureUrl: configurable ? deriveConfigureUrl(normalizedUrl, raw.configureUrl) : undefined,
   };
 }
 
@@ -338,8 +379,11 @@ export async function loadAddonDirectory(forceRefresh = false): Promise<Director
           name: a.name,
           description: a.description.slice(0, 120),
           manifestUrl: a.manifestUrl,
+          icon: a.icon,
           categories: a.categories.slice(0, 4),
           stremioCount: a.stremioCount,
+          configurable: a.configurable,
+          configureUrl: a.configureUrl,
         })),
       };
       localStorage.setItem(CACHE_KEY, JSON.stringify(compact));

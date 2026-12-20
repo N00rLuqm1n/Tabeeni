@@ -165,8 +165,8 @@ fn restore_main<R: Runtime>(app: &AppHandle<R>) {
 
 /// Creates the desktop system tray icon and menu (Show / Quit).
 pub(crate) fn setup_tray(app: &tauri::App) -> tauri::Result<()> {
-    let show_item = MenuItem::with_id(app, "tray_show", "إظهار تابعني / Show", true, None::<&str>)?;
-    let quit_item = MenuItem::with_id(app, "tray_quit", "خروج / Quit", true, None::<&str>)?;
+    let show_item = MenuItem::with_id(app, "tray_show", "إظهار تابعني", true, None::<&str>)?;
+    let quit_item = MenuItem::with_id(app, "tray_quit", "خروج نهائي", true, None::<&str>)?;
     let menu = Menu::with_items(app, &[&show_item, &quit_item])?;
 
     let mut builder = TrayIconBuilder::with_id("tabeeni-tray")

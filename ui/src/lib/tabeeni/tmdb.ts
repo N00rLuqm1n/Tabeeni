@@ -647,20 +647,50 @@ export async function searchMultiTmdb(query: string, lang: Lang): Promise<MultiS
   }
 }
 
+export type ProviderSortMode = 'popularity.desc' | 'newest' | 'vote_average.desc' | 'chronological';
+
 export async function discoverByProvider(
   provider: ProviderInfo,
   tab: 'all' | 'movie' | 'tv' | 'anime',
   lang: Lang,
-): Promise<{ items: MediaItem[]; isDemo: boolean }> {
+  page = 1,
+  sortMode: ProviderSortMode = 'popularity.desc',
+): Promise<{ items: MediaItem[]; totalPages: number; isDemo: boolean }> {
   if (!getTmdbApiKey()) {
     const all = demoForLang([...DEMO_MOVIES, ...DEMO_TV, ...DEMO_ANIME], lang);
     const filtered = tab === 'all' ? all : all.filter((i) => i.kind === tab);
-    return { items: filtered, isDemo: true };
+    return { items: filtered, totalPages: 1, isDemo: true };
   }
+
+  const pushUnratedLast = (list: MediaItem[]): MediaItem[] => {
+    if (sortMode === 'chronological' || sortMode === 'newest') return list;
+    const rated = list.filter((i) => i.rating > 0);
+    const unrated = list.filter((i) => i.rating <= 0);
+    return [...rated, ...unrated];
+  };
 
   try {
     const buildParams = (isTv: boolean, isAnime: boolean): Record<string, string> => {
-      const p: Record<string, string> = { sort_by: 'popularity.desc' };
+      const sortBy =
+        sortMode === 'newest'
+          ? isTv
+            ? 'first_air_date.desc'
+            : 'primary_release_date.desc'
+          : sortMode === 'chronological'
+            ? isTv
+              ? 'first_air_date.asc'
+              : 'primary_release_date.asc'
+            : sortMode;
+      const p: Record<string, string> = {
+        sort_by: sortBy,
+        page: String(page),
+      };
+      if (sortMode === 'vote_average.desc') {
+        p['vote_count.gte'] = '150';
+      }
+      if (sortMode === 'popularity.desc' || sortMode === 'vote_average.desc') {
+        p['vote_count.gte'] = p['vote_count.gte'] ?? '10';
+      }
       if (provider.tmdbWatchProviderId) {
         p.with_watch_providers = String(provider.tmdbWatchProviderId);
         p.watch_region = 'US';
@@ -677,33 +707,76 @@ export async function discoverByProvider(
     };
 
     if (tab === 'movie') {
-      const res = await tmdbGet<{ results: TmdbRawItem[] }>('/discover/movie', buildParams(false, false), lang);
-      return { items: res.results.map((r) => mapRawItem(r, 'movie')), isDemo: false };
+      const res = await tmdbGet<{ results: TmdbRawItem[]; total_pages?: number }>(
+        '/discover/movie',
+        buildParams(false, false),
+        lang,
+      );
+      return {
+        items: pushUnratedLast(res.results.map((r) => mapRawItem(r, 'movie'))),
+        totalPages: Math.min(500, res.total_pages ?? 1),
+        isDemo: false,
+      };
     }
     if (tab === 'tv') {
-      const res = await tmdbGet<{ results: TmdbRawItem[] }>('/discover/tv', buildParams(true, false), lang);
-      return { items: res.results.map((r) => mapRawItem(r, 'tv')), isDemo: false };
+      const res = await tmdbGet<{ results: TmdbRawItem[]; total_pages?: number }>(
+        '/discover/tv',
+        buildParams(true, false),
+        lang,
+      );
+      return {
+        items: pushUnratedLast(res.results.map((r) => mapRawItem(r, 'tv'))),
+        totalPages: Math.min(500, res.total_pages ?? 1),
+        isDemo: false,
+      };
     }
     if (tab === 'anime') {
-      const res = await tmdbGet<{ results: TmdbRawItem[] }>('/discover/tv', buildParams(true, true), lang);
+      const res = await tmdbGet<{ results: TmdbRawItem[]; total_pages?: number }>(
+        '/discover/tv',
+        buildParams(true, true),
+        lang,
+      );
       return {
-        items: res.results.map((r) => ({ ...mapRawItem(r, 'tv'), kind: 'anime' as const })),
+        items: pushUnratedLast(
+          res.results.map((r) => ({ ...mapRawItem(r, 'tv'), kind: 'anime' as const })),
+        ),
+        totalPages: Math.min(500, res.total_pages ?? 1),
         isDemo: false,
       };
     }
 
     const [mRes, tRes] = await Promise.all([
-      tmdbGet<{ results: TmdbRawItem[] }>('/discover/movie', buildParams(false, false), lang),
-      tmdbGet<{ results: TmdbRawItem[] }>('/discover/tv', buildParams(true, false), lang),
+      tmdbGet<{ results: TmdbRawItem[]; total_pages?: number }>(
+        '/discover/movie',
+        buildParams(false, false),
+        lang,
+      ),
+      tmdbGet<{ results: TmdbRawItem[]; total_pages?: number }>(
+        '/discover/tv',
+        buildParams(true, false),
+        lang,
+      ),
     ]);
     const combined = [
-      ...mRes.results.slice(0, 10).map((r) => mapRawItem(r, 'movie')),
-      ...tRes.results.slice(0, 10).map((r) => mapRawItem(r, 'tv')),
+      ...mRes.results.map((r) => mapRawItem(r, 'movie')),
+      ...tRes.results.map((r) => mapRawItem(r, 'tv')),
     ];
-    return { items: combined, isDemo: false };
+    if (sortMode === 'chronological') {
+      combined.sort((a, b) => a.year.localeCompare(b.year));
+    } else if (sortMode === 'newest') {
+      combined.sort((a, b) => b.year.localeCompare(a.year));
+    } else if (sortMode === 'vote_average.desc') {
+      combined.sort((a, b) => b.rating - a.rating);
+    }
+    const maxPages = Math.min(500, Math.max(mRes.total_pages ?? 1, tRes.total_pages ?? 1));
+    return {
+      items: pushUnratedLast(combined),
+      totalPages: maxPages,
+      isDemo: false,
+    };
   } catch {
     const all = demoForLang([...DEMO_MOVIES, ...DEMO_TV, ...DEMO_ANIME], lang);
-    return { items: tab === 'all' ? all : all.filter((i) => i.kind === tab), isDemo: true };
+    return { items: tab === 'all' ? all : all.filter((i) => i.kind === tab), totalPages: 1, isDemo: true };
   }
 }
 

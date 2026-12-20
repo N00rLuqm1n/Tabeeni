@@ -4,7 +4,7 @@
 
 **مشغل وتطبيق بث سينمائي حديث وسريع لسطح المكتب مبني بـ Tauri v2 وRust وSvelte 5.**
 
-[![Release](https://img.shields.io/badge/Release-v0.3.4-e50914?style=for-the-badge)](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v0.3.5-e50914?style=for-the-badge)](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows)](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
 [![Tauri v2](https://img.shields.io/badge/Tauri-v2-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)](https://tauri.app)
 [![Rust](https://img.shields.io/badge/Rust-Engine-000000?style=for-the-badge&logo=rust)](https://www.rust-lang.org)
@@ -58,8 +58,8 @@
 
 1. توجه إلى صفحة [**الإصدارات (Releases)**](https://github.com/N00rLuqm1n/Tabeeni/releases/latest).
 2. حمّل ملف التثبيت المناسب:
-   - **`Tabeeni_0.3.4_x64-setup.exe`** (موصى به — مثبّت NSIS)
-   - **`Tabeeni_0.3.4_x64_en-US.msi`** (حزمة MSI)
+   - **`Tabeeni_0.3.5_x64-setup.exe`** (موصى به — مثبّت NSIS)
+   - **`Tabeeni_0.3.5_x64_en-US.msi`** (حزمة MSI)
 3. شغّل المثبّت واتبع الخطوات.
 
 ### ملاحظة Windows SmartScreen

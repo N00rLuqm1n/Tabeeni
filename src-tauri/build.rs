@@ -52,7 +52,15 @@ fn main() {
             "secret_status",
             "cache_usage",
             "clear_cache",
+            "open_cache_dir",
             "choose_download_dir",
+            "set_minimize_to_tray_enabled",
+            "get_autostart_enabled",
+            "set_autostart_enabled",
+            "show_custom_toast",
+            "get_toast_payload",
+            "dismiss_custom_toast",
+            "open_toast_media",
             "network_status",
             "recheck_network",
             "validate_wireguard_config",
@@ -61,6 +69,7 @@ fn main() {
             "public_ip",
             "fetch_url_text",
             "fetch_url_bytes",
+            "http_request",
         ]))
         // We embed the Windows manifest ourselves (below) so test binaries get it too.
         .windows_attributes(tauri_build::WindowsAttributes::new_without_app_manifest());

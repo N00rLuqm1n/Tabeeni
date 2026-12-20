@@ -1,7 +1,7 @@
 {
   "name": "tabeeni",
   "private": true,
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Stream at the speed of the swarm.",
   "license": "MIT OR Apache-2.0",
   "type": "module",

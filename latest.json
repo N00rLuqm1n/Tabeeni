@@ -1,11 +1,11 @@
 {
-  "version": "0.3.4",
-  "notes": "تحديث تجريبي v0.3.4: تم التحقق من نظام التحديث التلقائي وإضافة لقطات الشاشة الرسمية للتطبيق.",
-  "pub_date": "2026-12-20T10:10:00Z",
+  "version": "0.3.5",
+  "notes": "إصدار v0.3.5: إصلاح الإشعار المخصّص، فتح المجلد، System Tray، التشغيل التلقائي، Debrid عبر Rust، شعارات وزر «إعداد» في متجر Stremio، وترقيم الصفحات والفرز الذكي في صفحات المنصات.",
+  "pub_date": "2026-12-20T10:25:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTU44Mk4ya0dVZHM3VzlSZjlzZTdOZG56WEw2TDN1Nzd1eE9tWmYvSnJJcFhUazJZdjBKV1EvNUtxYm1hMXZzUWhWQThBdDc3ajltQ3FqSnRQSHFNa0h0aC9LUzFXRmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYxMTg3CWZpbGU6VGFiZWVuaV8wLjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQKd1paYzRMZEpKU0ZYdEFWVmZ5TzA0cVpId2JRSVFkN1RoOGJFVy80aVAyQlBvOUJiRW9CY1VkeEc5RVNFYTdpYXhLQXQ4RVFzMkpBeEVrekEzS3FvQ2c9PQo=",
-      "url": "https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.4/Tabeeni_0.3.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTU44Mk4ya0dVZGxOcWtNaU94OGE5ZEwya253WDlJSzEydXdYbXZxMWFIV21lNDhhRldDT2NvV2xXVDFFUUVycms0eWd0YWl5YlphbnhPazR1bkpmdmdQS2FuQnRBa0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYyMDg0CWZpbGU6VGFiZWVuaV8wLjMuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjUKTTRjb3ZMZm92ZTBRaFNoMStueVRwT25BT0pVY1N5Q3NrMUErRmRKa2ZBZmYyMUV6TlVBQ3p3VUlYYjZ6dGEwTTBnMzZYZTNlUHZiK1MzUVk4WkxrQ2c9PQo=",
+      "url": "https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.5/Tabeeni_0.3.5_x64-setup.exe"
     }
   }
 }

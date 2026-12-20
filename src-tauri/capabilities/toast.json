@@ -1,0 +1,14 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "toast",
+  "description": "Minimal permissions for the custom floating notification toast window.",
+  "windows": ["tabeeni-toast"],
+  "local": true,
+  "permissions": [
+    "allow-get-toast-payload",
+    "allow-dismiss-custom-toast",
+    "allow-open-toast-media",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten"
+  ]
+}

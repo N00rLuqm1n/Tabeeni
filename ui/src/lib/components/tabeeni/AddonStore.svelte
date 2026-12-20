@@ -1,6 +1,7 @@
 <!-- SPDX-License-Identifier: MIT OR Apache-2.0 -->
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { openLink } from '../../ipc';
   import {
     FALLBACK_ADDONS,
     getAddonPriorityScore,
@@ -21,6 +22,16 @@
   let sortBy = $state<'best' | 'name' | 'installed'>('best');
   let visibleCount = $state(24);
   let customUrl = $state('');
+  let failedIcons = $state<Record<string, boolean>>({});
+
+  function markIconFailed(url: string): void {
+    failedIcons = { ...failedIcons, [url]: true };
+  }
+
+  function handleConfigure(addon: AddonEntry): void {
+    const target = addon.configureUrl ?? addon.manifestUrl.replace(/\/manifest\.json$/i, '/configure');
+    void openLink(target).catch(() => undefined);
+  }
 
   const RECOMMENDED_IDS = ['torrentio', 'comet', 'mediafusion', 'opensubtitles-v3', 'cinemeta'];
   const recommendedAddons = $derived(
@@ -184,8 +195,14 @@
         <article class="addon-item" class:installed>
           <div class="addon-top" dir="ltr">
             <div class="icon-frame">
-              {#if addon.icon}
-                <img src={addon.icon} alt={addon.name} class="addon-icon" loading="lazy" />
+              {#if addon.icon && !failedIcons[addon.manifestUrl]}
+                <img
+                  src={addon.icon}
+                  alt={addon.name}
+                  class="addon-icon"
+                  loading="lazy"
+                  onerror={() => markIconFailed(addon.manifestUrl)}
+                />
               {:else}
                 <div class="addon-icon-fallback">{addon.name.slice(0, 1).toUpperCase()}</div>
               {/if}
@@ -205,6 +222,15 @@
           <p class="addon-desc" dir="ltr">{addon.description}</p>
 
           <div class="addon-foot">
+            {#if addon.configurable && addon.configureUrl}
+              <button
+                type="button"
+                class="compact-btn configure-btn"
+                onclick={() => handleConfigure(addon)}
+              >
+                {i18n.lang === 'ar' ? 'إعداد' : 'Configure'}
+              </button>
+            {/if}
             <button
               type="button"
               class="compact-btn"
@@ -467,7 +493,20 @@
 
   .addon-foot {
     display: flex;
+    align-items: center;
     justify-content: flex-end;
+    gap: 8px;
+  }
+
+  .configure-btn {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+
+  .configure-btn:hover {
+    background: var(--surface-hover);
+    border-color: var(--accent);
   }
 
   .compact-btn {

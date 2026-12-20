@@ -263,7 +263,7 @@ class TabeeniStore {
       enabled: true,
       position: 'bottom-right',
       trendingEnabled: true,
-      selectedProviders: ['netflix', 'marvel'],
+      selectedProviders: [],
       watchlistAlerts: [],
     }),
   );
