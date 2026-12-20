@@ -70,7 +70,7 @@
     "longDescription": "تابعني (Tabeeni) streams any torrent, video or audio, straight from the swarm: it starts in seconds and skips to any moment almost instantly, with no servers, accounts, or limits.",
     "copyright": "Copyright (c) 2026 Tabeeni Contributors",
     "license": "MIT OR Apache-2.0",
-    "homepage": "https://github.com/tabeeni/tabeeni",
+    "homepage": "https://github.com/N00rLuqm1n/Tabeeni",
     "icon": [
       "icons/32x32.png",
       "icons/128x128.png",
@@ -123,7 +123,7 @@
     "updater": {
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDc2OTQ0MURBOERDRDM3Q0MKUldUTU44Mk4ya0dVZHR5SUJMWUxTMit6dWhYMi9Pb1pvbGp0ZEdBYzRSdGNxYy8rclRETUxzNXgK",
       "endpoints": [
-        "https://github.com/tabeeni/tabeeni/releases/latest/download/latest.json"
+        "https://github.com/N00rLuqm1n/Tabeeni/releases/latest/download/latest.json"
       ]
     }
   }

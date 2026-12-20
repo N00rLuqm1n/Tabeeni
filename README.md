@@ -4,8 +4,8 @@
 
 **مشغل وتطبيق بث سينمائي حديث وسريع لسطح المكتب مبني بـ Tauri v2 وRust وSvelte 5.**
 
-[![Release](https://img.shields.io/badge/Release-v0.3.3-e50914?style=for-the-badge)](https://github.com/tabeeni/tabeeni/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows)](https://github.com/tabeeni/tabeeni/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v0.3.3-e50914?style=for-the-badge)](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows)](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
 [![Tauri v2](https://img.shields.io/badge/Tauri-v2-24C8DB?style=for-the-badge&logo=tauri&logoColor=white)](https://tauri.app)
 [![Rust](https://img.shields.io/badge/Rust-Engine-000000?style=for-the-badge&logo=rust)](https://www.rust-lang.org)
 [![Svelte 5](https://img.shields.io/badge/Svelte-5%20Runes-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)](https://svelte.dev)
@@ -49,7 +49,7 @@
 
 ## التحميل والتثبيت السريع (Windows)
 
-1. توجه إلى صفحة [**الإصدارات (Releases)**](https://github.com/tabeeni/tabeeni/releases/latest).
+1. توجه إلى صفحة [**الإصدارات (Releases)**](https://github.com/N00rLuqm1n/Tabeeni/releases/latest).
 2. حمّل ملف التثبيت المناسب:
    - **`Tabeeni_0.3.3_x64-setup.exe`** (موصى به — مثبّت NSIS)
    - **`Tabeeni_0.3.3_x64_en-US.msi`** (حزمة MSI)
