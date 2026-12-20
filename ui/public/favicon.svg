@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#22080a" />
+      <stop offset="55%" stop-color="#0f0a0b" />
+      <stop offset="100%" stop-color="#0a0a0a" />
+    </radialGradient>
+    <linearGradient id="playGrad" x1="25%" y1="15%" x2="80%" y2="85%">
+      <stop offset="0%" stop-color="#ff2e38" />
+      <stop offset="48%" stop-color="#e50914" />
+      <stop offset="100%" stop-color="#9e050d" />
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#e50914" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgGlow)" stroke="url(#ringGrad)" stroke-width="6" />
+  <circle cx="256" cy="256" r="142" fill="#e50914" fill-opacity="0.12" />
+  <path
+    d="M196 154 C196 141 210 133 221 140 L358 232 C368 239 368 255 358 262 L221 354 C210 361 196 353 196 340 Z"
+    fill="url(#playGrad)"
+  />
+  <path
+    d="M214 166 L334 247 L214 328 Z"
+    fill="#ffffff"
+    fill-opacity="0.14"
+  />
+</svg>
