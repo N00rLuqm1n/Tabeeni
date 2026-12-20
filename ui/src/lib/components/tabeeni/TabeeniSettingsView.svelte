@@ -456,8 +456,8 @@
         <h2>{i18n.lang === 'ar' ? 'تحديثات التطبيق' : 'App Updates'}</h2>
         <p class="desc">
           {i18n.lang === 'ar'
-            ? 'تحقق من توفر إصدارات أحدث من تابعني عبر GitHub Releases.'
-            : 'Check for newer versions of Tabeeni from GitHub Releases.'}
+            ? 'الإصدار الحالي: v0.3.4 — تحقق من توفر إصدارات أحدث من تابعني عبر GitHub Releases.'
+            : 'Current version: v0.3.4 — Check for newer versions of Tabeeni from GitHub Releases.'}
         </p>
         <div class="input-row">
           <button

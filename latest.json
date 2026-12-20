@@ -1,11 +1,11 @@
 {
-  "version": "0.3.3",
-  "notes": "الإصدار الرسمي الأول لتابعني (Tabeeni v0.3.3): بحث مزدوج، دعم Debrid المباشر، ترجمة عربية ذكية بعمودين، المشاهدة معاً حتى 10 أعضاء، إشعارات مخصّصة، وتحديث تلقائي مدمج.",
-  "pub_date": "2026-12-20T09:00:00Z",
+  "version": "0.3.4",
+  "notes": "تحديث تجريبي v0.3.4: تم التحقق من نظام التحديث التلقائي وإضافة لقطات الشاشة الرسمية للتطبيق.",
+  "pub_date": "2026-12-20T10:10:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTU44Mk4ya0dVZHFXaGg0cnduOHNqVzhkTDRBK1pUbHcwRDhyKzBtVjlOMlBqYjBPNmZSbThSY0NGR29WblJHYS9EWHNKVWIvVytXRzJGN2RNaTNlSWhDMVpWTE15aEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzU5MDE1CWZpbGU6VGFiZWVuaV8wLjMuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjMKTWVyWG9RTTRudkNIZmRKMEVrT1gyWm1xajBDSitRaUg0YXdjc3pvUzl1eG12eXZiLzAvRHVIVVhBTlQ4ZjF5ejZVUkRaWHozajdMaldoTUY0alJMQlE9PQo=",
-      "url": "https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.3/Tabeeni_0.3.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTU44Mk4ya0dVZHM3VzlSZjlzZTdOZG56WEw2TDN1Nzd1eE9tWmYvSnJJcFhUazJZdjBKV1EvNUtxYm1hMXZzUWhWQThBdDc3ajltQ3FqSnRQSHFNa0h0aC9LUzFXRmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzYxMTg3CWZpbGU6VGFiZWVuaV8wLjMuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4zLjQKd1paYzRMZEpKU0ZYdEFWVmZ5TzA0cVpId2JRSVFkN1RoOGJFVy80aVAyQlBvOUJiRW9CY1VkeEc5RVNFYTdpYXhLQXQ4RVFzMkpBeEVrekEzS3FvQ2c9PQo=",
+      "url": "https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.4/Tabeeni_0.3.4_x64-setup.exe"
     }
   }
 }

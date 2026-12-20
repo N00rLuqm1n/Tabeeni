@@ -31,7 +31,7 @@ fn shared_client() -> Result<&'static Client, String> {
     }
     let built = Client::builder()
         .timeout(REQUEST_TIMEOUT)
-        .user_agent("Tabeeni/0.3.3 (StremioAddonClient)")
+        .user_agent("Tabeeni/0.3.4 (StremioAddonClient)")
         .build()
         .map_err(|e| format!("failed to build HTTP client: {e}"))?;
     let _ = CLIENT.set(built);
