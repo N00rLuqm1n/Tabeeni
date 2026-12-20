@@ -6,10 +6,10 @@
 
 ## التحميل
 
-أحدث إصدار تجريبي متاح حالياً هو **`v0.3.5`** (Windows 10/11 — x64):
+أحدث إصدار تجريبي متاح حالياً هو **`v0.3.6`** (Windows 10/11 — x64):
 
-- [تحميل المثبّت المباشر (`Tabeeni_0.3.5_x64-setup.exe`)](https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.5/Tabeeni_0.3.5_x64-setup.exe)
-- [حزمة MSI (`Tabeeni_0.3.5_x64_en-US.msi`)](https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.5/Tabeeni_0.3.5_x64_en-US.msi)
+- [تحميل المثبّت المباشر (`Tabeeni_0.3.6_x64-setup.exe`)](https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.6/Tabeeni_0.3.6_x64-setup.exe)
+- [حزمة MSI (`Tabeeni_0.3.6_x64_en-US.msi`)](https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.6/Tabeeni_0.3.6_x64_en-US.msi)
 - [صفحة جميع الإصدارات (Releases)](https://github.com/N00rLuqm1n/Tabeeni/releases)
 
 ## لقطات الشاشة
