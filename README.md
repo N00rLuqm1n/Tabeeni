@@ -6,11 +6,18 @@
 
 ## التحميل
 
-أحدث إصدار تجريبي متاح حالياً هو **`v0.3.9`** (Windows 10/11 — x64):
+أحدث إصدار تجريبي متاح حالياً هو **`v0.3.10`** (Windows 10/11 — x64):
 
-- [تحميل المثبّت المباشر (`Tabeeni_0.3.9_x64-setup.exe`)](https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.9/Tabeeni_0.3.9_x64-setup.exe)
-- [حزمة MSI (`Tabeeni_0.3.9_x64_en-US.msi`)](https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.9/Tabeeni_0.3.9_x64_en-US.msi)
+- [تحميل المثبّت المباشر (`Tabeeni_0.3.10_x64-setup.exe`)](https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.10/Tabeeni_0.3.10_x64-setup.exe)
+- [حزمة MSI (`Tabeeni_0.3.10_x64_en-US.msi`)](https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.10/Tabeeni_0.3.10_x64_en-US.msi)
 - [صفحة جميع الإصدارات (Releases)](https://github.com/N00rLuqm1n/Tabeeni/releases)
+
+## لماذا تابعني؟
+
+- **بدون إعلانات:** تجربة مشاهدة نظيفة 100% خالية من النوافذ والإعلانات المزعجة.
+- **مجاني بالكامل:** جميع المميزات متاحة مجاناً بدون أي رسوم أو خطط مدفوعة.
+- **بدون تسجيل دخول أو اشتراكات:** شغّل التطبيق وابدأ المشاهدة مباشرةً دون حسابات أو قيود.
+- **جودات عالية (`1080p` و`4K`):** تشغيل مباشر بأعلى دقة ممكنة مع ترتيب ذكي يفضّل أسرع المصادر.
 
 ## لقطات الشاشة
 
