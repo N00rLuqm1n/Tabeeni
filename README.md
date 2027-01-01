@@ -1,58 +1,83 @@
-# تابعني — Tabeeni
+<div align="center">
 
-> **ملاحظة:** البرنامج حالياً في **مرحلة تجريبية (Beta / Experimental)** وليس إصداراً نهائياً. قد تظهر بعض الأخطاء أو النواقص أثناء الاستخدام.
+<img src="docs/media/logo.svg" width="96" alt="" />
 
-تطبيق سطح مكتب لنظام Windows يتيح تصفح وتشغيل الأفلام والمسلسلات والأنمي مع دعم الترجمة العربية وغرف المشاهدة الجماعية.
+# تابعني · Tabeeni
 
-## التحميل
+**أفلامك ومسلسلاتك في مكان واحد، بترجمتها العربية.**<br>
+مجاني لويندوز، بلا إعلانات ولا حساب.
 
-أحدث إصدار تجريبي متاح حالياً هو **`v0.3.10`** (Windows 10/11 — x64):
+[![أحدث إصدار](https://img.shields.io/github/v/release/N00rLuqm1n/Tabeeni?label=%D8%A3%D8%AD%D8%AF%D8%AB%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=e50914&style=flat-square)](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
+![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-2a2a32?style=flat-square)
 
-- [تحميل المثبّت المباشر (`Tabeeni_0.3.10_x64-setup.exe`)](https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.10/Tabeeni_0.3.10_x64-setup.exe)
-- [حزمة MSI (`Tabeeni_0.3.10_x64_en-US.msi`)](https://github.com/N00rLuqm1n/Tabeeni/releases/download/v0.3.10/Tabeeni_0.3.10_x64_en-US.msi)
-- [صفحة جميع الإصدارات (Releases)](https://github.com/N00rLuqm1n/Tabeeni/releases)
+### [تحميل أحدث إصدار](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
+
+[English below](#english)
+
+<img src="docs/media/home.webp" alt="الصفحة الرئيسية" />
+
+</div>
 
 ## لماذا تابعني؟
 
-- **بدون إعلانات:** تجربة مشاهدة نظيفة 100% خالية من النوافذ والإعلانات المزعجة.
-- **مجاني بالكامل:** جميع المميزات متاحة مجاناً بدون أي رسوم أو خطط مدفوعة.
-- **بدون تسجيل دخول أو اشتراكات:** شغّل التطبيق وابدأ المشاهدة مباشرةً دون حسابات أو قيود.
-- **جودات عالية (`1080p` و`4K`):** تشغيل مباشر بأعلى دقة ممكنة مع ترتيب ذكي يفضّل أسرع المصادر.
+- **يبدأ بسرعة:** يقارن المصادر ويجهّز أفضلها وأنت تقرأ عن العمل، وإن سكت مصدر انتقل إلى غيره.
+- **ترجمة عربية تُقرأ براحة:** تُحمَّل الأقرب لنسختك تلقائياً، ويُضبط توقيتها، وتُصحَّح علامات ترقيمها. اضغط `T` للتالية.
+- **المصادر داخل المشغّل:** غيّر الجودة أو المصدر وأكمل من الموضع نفسه.
+- **المشاهدة معاً:** غرفة لعشرة أشخاص، بتشغيل متزامن ودردشة.
+- **الحلقات تتوالى** إلى الموسم التالي، مع تخطي المقدمة.
+- **تنزيل** للمشاهدة بلا إنترنت، و**ملف شخصي** لكل فرد، و**نسخة احتياطية** يومية.
+- **Debrid** ‏(Real-Debrid وTorBox وAllDebrid وPremiumize) و**إضافات Stremio**.
+- **16 لغة للواجهة** (14 منها ترجمة آلية لم تُراجَع)، و75 للترجمة والصوت.
 
-## لقطات الشاشة
-
-| الصفحة الرئيسية | استكشاف الأعمال |
+| المشغّل | اختيار الترجمة |
 | :---: | :---: |
-| ![الصفحة الرئيسية](docs/media/home1.png) | ![استكشاف الأعمال](docs/media/home2.png) |
+| ![المشغّل](docs/media/player.webp) | ![اختيار الترجمة](docs/media/subtitles.webp) |
+| **المصادر أثناء المشاهدة** | **صفحة العمل** |
+| ![المصادر](docs/media/sources.webp) | ![صفحة العمل](docs/media/details.webp) |
+| **المشاهدة معاً** | **الإعدادات** |
+| ![المشاهدة معاً](docs/media/party.webp) | ![الإعدادات](docs/media/settings.webp) |
 
-| المشغل | قائمة الترجمات |
-| :---: | :---: |
-| ![المشغل](docs/media/player.png) | ![قائمة الترجمات](docs/media/subtitles.png) |
+## التثبيت
 
-| المشاهدة معاً | تفاصيل الممثل |
-| :---: | :---: |
-| ![المشاهدة معاً](docs/media/watch-together.png) | ![تفاصيل الممثل](docs/media/details.png) |
+1. حمّل ملف `-setup.exe` من [أحدث إصدار](https://github.com/N00rLuqm1n/Tabeeni/releases/latest) وشغّله. يثبَّت لحسابك ولا يحتاج صلاحية مدير. ملف `.msi` بديل لمن يفضّله.
+2. المثبّت بلا شهادة تجارية، فقد يحذّرك ويندوز: اختر **More info** ثم **Run anyway**.
+3. في أول تشغيل أضف [مفتاح TMDB المجاني](https://www.themoviedb.org/settings/api)، فهو يجلب الملصقات والأوصاف.
 
-| الإعدادات |
-| :---: |
-| ![الإعدادات](docs/media/settings.png) |
+بعدها تصلك التحديثات داخل البرنامج.
 
-## ما الذي يقدمه البرنامج حالياً
+## اختصارات المشغّل
 
-- بحث مزدوج عن المصادر عبر محرك البحث المدمج وإضافات Stremio، مع إمكانية اختيار أي نسخة يدوياً.
-- دعم حسابات Debrid (`Real-Debrid` و`TorBox` و`AllDebrid` و`Premiumize`) للبث المباشر عند توفر مفتاح API.
-- جلب الترجمات العربية من عدة مصادر مع دعم الترميز `Windows-1256` و`UTF-8` وتعديل التوقيت والمظهر.
-- غرف مشاهدة جماعية (`Watch Together`) عبر الإنترنت حتى 10 أعضاء مع مزامنة التشغيل والدردشة.
-- بروفايلات محلية منفصلة مع نسخ احتياطي بصيغة `JSON`.
-- إشعارات سطح مكتب مخصّصة وخيار العمل في الخلفية عبر `System Tray`.
-- تحديثات تلقائية عبر GitHub Releases.
+| المفتاح | الوظيفة |
+| :---: | --- |
+| `T` | الترجمة غلط، جرّب التالية |
+| `S` | مصادر أخرى |
+| `G` / `H` | تقديم الترجمة أو تأخيرها |
+| `F` | ملء الشاشة |
+| `I` | معلومات البث |
 
-## ملاحظات قبل الاستخدام
+## مهم
 
-- **تحذير Windows SmartScreen:** البرنامج غير موقّع بشهادة رقمية تجارية في المرحلة الحالية، لذا قد يظهر تحذير عند التشغيل الأول. اضغط على **More info** ثم **Run anyway** بعد التحقق من بصمة `SHA-256` الموجودة في صفحة الإصدار.
-- **مفتاح TMDB API:** لعرض الكتالوج والتفاصيل، ستحتاج إلى إدخال مفتاح API مجاني (v3) من حسابك في [themoviedb.org/settings/api](https://www.themoviedb.org/settings/api) داخل شاشة البداية أو الإعدادات.
-- **البث المباشر (Live TV):** غير مكتمل بعد وسيُعمل عليه في تحديثات لاحقة.
+- ما زال البرنامج **نسخة تجريبية**. [أخبرنا](https://github.com/N00rLuqm1n/Tabeeni/issues) بما تجده، مع رقم الإصدار.
+- تابعني لا يستضيف أي محتوى. شاهد ما يحق لك مشاهدته في بلدك.
+- التورنت يُظهر عنوان اتصالك (IP) للمشاركين الآخرين، ويرفع أجزاء مما تشاهده أثناء المشاهدة.
 
-## الإبلاغ عن المشاكل
+---
 
-إذا واجهت أي خطأ أو لديك اقتراح، يرجى فتح تذكرة في قسم [Issues](https://github.com/N00rLuqm1n/Tabeeni/issues) مع ذكر رقم الإصدار ووصف مختصر للمشكلة.
+<h2 id="english">English</h2>
+
+**Tabeeni** is a free Windows app for your films and shows, with subtitles, no ads and no account. Arabic comes first, right to left, and the interface speaks 16 languages (14 are machine translated so far).
+
+- **Starts fast:** compares the sources and gets the best one ready while you read, and leaves a silent one for another.
+- **Subtitles that read well:** the closest one loads by itself and is matched to the video. Press `T` for the next.
+- **Change the source inside the player** and go on from the same place.
+- **Watch together:** rooms for up to 10 people, in step, with chat.
+- Downloads, profiles, daily backup, Debrid services, and Stremio add-ons.
+
+**Install:** run the `-setup.exe` from the [latest release](https://github.com/N00rLuqm1n/Tabeeni/releases/latest). If Windows warns you, choose **More info**, then **Run anyway**: the installer has no commercial certificate. The first start asks for a free [TMDB key](https://www.themoviedb.org/settings/api).
+
+Tabeeni hosts no content. Watch only what you have the right to. With torrents, your IP address is visible to others sharing the file, and parts are uploaded while you watch.
+
+---
+
+<sub>في الصور أفلام مفتوحة من [Blender Studio](https://studio.blender.org/films/) برخصة CC BY. · The pictures show open films by Blender Studio, CC BY.<br>
+مبني على [TorrentPlayer](https://github.com/torrentplayer/torrentplayer) · Built on TorrentPlayer · MIT / Apache-2.0</sub>
