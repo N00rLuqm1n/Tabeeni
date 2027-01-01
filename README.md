@@ -7,7 +7,7 @@
 **أفلامك ومسلسلاتك في مكان واحد، بترجمتها العربية.**<br>
 مجاني لويندوز، بلا إعلانات ولا حساب.
 
-[![أحدث إصدار](https://img.shields.io/github/v/release/N00rLuqm1n/Tabeeni?label=%D8%A3%D8%AD%D8%AF%D8%AB%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1&color=e50914&style=flat-square)](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
+[![أحدث إصدار](https://img.shields.io/github/v/release/N00rLuqm1n/Tabeeni?label=version&color=e50914&style=flat-square)](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-2a2a32?style=flat-square)
 
 ### [تحميل أحدث إصدار](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
