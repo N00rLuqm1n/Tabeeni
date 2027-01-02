@@ -9,10 +9,11 @@
 
 [![أحدث إصدار](https://img.shields.io/github/v/release/N00rLuqm1n/Tabeeni?label=version&color=e50914&style=flat-square)](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-2a2a32?style=flat-square)
+![16 languages](https://img.shields.io/badge/languages-16-2a2a32?style=flat-square)
 
-### [تحميل أحدث إصدار](https://github.com/N00rLuqm1n/Tabeeni/releases/latest)
+### [تحميل لويندوز](https://github.com/N00rLuqm1n/Tabeeni/releases/latest) · [الموقع](https://tabeeni.vercel.app)
 
-[English below](#english)
+[المميزات](#لماذا-تابعني) · [التثبيت](#التثبيت) · [أسئلة](#أسئلة) · [English](#english)
 
 <img src="docs/media/home.webp" alt="الصفحة الرئيسية" />
 
@@ -21,11 +22,14 @@
 ## لماذا تابعني؟
 
 - **يبدأ بسرعة:** يقارن المصادر ويجهّز أفضلها وأنت تقرأ عن العمل، وإن سكت مصدر انتقل إلى غيره.
-- **ترجمة عربية تُقرأ براحة:** تُحمَّل الأقرب لنسختك تلقائياً، ويُضبط توقيتها، وتُصحَّح علامات ترقيمها. اضغط `T` للتالية.
+- **ترجمة عربية تُقرأ براحة:** من قائمة OpenSubtitles الكاملة وإضافات Stremio. تُحمَّل الأقرب لنسختك تلقائياً، ويُضبط توقيتها، وتُصحَّح علامات ترقيمها. اضغط `T` للتالية.
 - **المصادر داخل المشغّل:** غيّر الجودة أو المصدر وأكمل من الموضع نفسه.
 - **المشاهدة معاً:** غرفة لعشرة أشخاص، بتشغيل متزامن ودردشة.
 - **الحلقات تتوالى** إلى الموسم التالي، مع تخطي المقدمة.
-- **تنزيل** للمشاهدة بلا إنترنت، و**ملف شخصي** لكل فرد، و**نسخة احتياطية** يومية.
+- **لكل من في البيت:** ملف شخصي برمز لكل فرد، و**ملف للأطفال** لا يعرض إلا أعمال الأطفال والعائلة.
+- **يقترح عليك:** «لأنك شاهدت…» وزر «اختر لي».
+- **مؤقت النوم وفصول الفيلم** داخل المشغّل.
+- **تنزيل** للمشاهدة بلا إنترنت، و**نسخة احتياطية** يومية.
 - **Debrid** ‏(Real-Debrid وTorBox وAllDebrid وPremiumize) و**إضافات Stremio**.
 - **16 لغة للواجهة** (14 منها ترجمة آلية لم تُراجَع)، و75 للترجمة والصوت.
 
@@ -36,6 +40,8 @@
 | ![المصادر](docs/media/sources.webp) | ![صفحة العمل](docs/media/details.webp) |
 | **المشاهدة معاً** | **الإعدادات** |
 | ![المشاهدة معاً](docs/media/party.webp) | ![الإعدادات](docs/media/settings.webp) |
+| **من يشاهد؟** | **الرئيسية** |
+| ![من يشاهد؟](docs/media/who.webp) | ![الرئيسية](docs/media/browse.webp) |
 
 ## التثبيت
 
@@ -55,11 +61,32 @@
 | `F` | ملء الشاشة |
 | `I` | معلومات البث |
 
-## مهم
+## أسئلة
 
-- ما زال البرنامج **نسخة تجريبية**. [أخبرنا](https://github.com/N00rLuqm1n/Tabeeni/issues) بما تجده، مع رقم الإصدار.
-- تابعني لا يستضيف أي محتوى. شاهد ما يحق لك مشاهدته في بلدك.
-- التورنت يُظهر عنوان اتصالك (IP) للمشاركين الآخرين، ويرفع أجزاء مما تشاهده أثناء المشاهدة.
+<details><summary><b>لماذا يحذّرني ويندوز؟</b></summary><br>
+
+المثبّت بلا شهادة تجارية بعد. حمّله من هنا أو من [الموقع](https://tabeeni.vercel.app) فقط. بصمات <bdi>SHA-256</bdi> للملفات مرفقة مع كل إصدار.
+</details>
+
+<details><summary><b>هل يدعم Real-Debrid وTorBox؟</b></summary><br>
+
+نعم بمفتاحك الخاص، ومعهما AllDebrid وPremiumize: الإعدادات، المصادر.
+</details>
+
+<details><summary><b>ماذا يرى الآخرون عني؟</b></summary><br>
+
+مكتبتك وسجلك يبقيان على جهازك. أما في التورنت فعنوان اتصالك (IP) يظهر للمشاركين الآخرين، وتُرفع أجزاء مما تشاهده أثناء المشاهدة.
+</details>
+
+<details><summary><b>هل توجد نسخة للجوال أو ماك؟</b></summary><br>
+
+ليس الآن. تابعني لويندوز فقط.
+</details>
+
+> [!IMPORTANT]
+> تابعني لا يستضيف أي محتوى. شاهد ما يحق لك مشاهدته في بلدك.
+
+وجدت مشكلة؟ [أخبرنا هنا](https://github.com/N00rLuqm1n/Tabeeni/issues) مع رقم الإصدار.
 
 ---
 
@@ -71,7 +98,9 @@
 - **Subtitles that read well:** the closest one loads by itself and is matched to the video. Press `T` for the next.
 - **Change the source inside the player** and go on from the same place.
 - **Watch together:** rooms for up to 10 people, in step, with chat.
-- Downloads, profiles, daily backup, Debrid services, and Stremio add-ons.
+- **For everyone at home:** profiles with a PIN, and a children’s profile that shows works for children and families only.
+- **Sleep timer, chapters, “Because you watched”** and Pick for me.
+- Downloads, daily backup, Debrid services (Real-Debrid, TorBox, AllDebrid, Premiumize), and Stremio add-ons.
 
 **Install:** run the `-setup.exe` from the [latest release](https://github.com/N00rLuqm1n/Tabeeni/releases/latest). If Windows warns you, choose **More info**, then **Run anyway**: the installer has no commercial certificate. The first start asks for a free [TMDB key](https://www.themoviedb.org/settings/api).
 
